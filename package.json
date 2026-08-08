@@ -1,0 +1,9 @@
+{
+  "name": "gj-lions-availability",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GJ Lions Cricket Club — match availability, batting position, and Playing XI site",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
